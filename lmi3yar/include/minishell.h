@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   minishell.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/05/21 15:01:01 by machaq            #+#    #+#             */
+/*   Updated: 2025/05/21 15:01:03 by machaq           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #ifndef MINISHELL_H
 # define MINISHELL_H
 
@@ -69,7 +81,7 @@ typedef struct s_env
 
 typedef enum s_Token
 {
-	PIPE = 1,
+	PIPE = 5,
 	REDIRECTION_OUT,
 	REDIRECTION_IN,
 	HEREDOC,
